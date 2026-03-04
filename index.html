@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Flip Clock</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="clock">
+            <div class="unit-group">
+                <div class="cards">
+                    <div class="flip-card" data-unit="hours-tens">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-unit="hours-ones">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="unit-label">시</div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="unit-group">
+                <div class="cards">
+                    <div class="flip-card" data-unit="minutes-tens">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-unit="minutes-ones">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="unit-label">분</div>
+            </div>
+
+            <div class="separator">:</div>
+
+            <div class="unit-group">
+                <div class="cards">
+                    <div class="flip-card" data-unit="seconds-tens">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                    <div class="flip-card" data-unit="seconds-ones">
+                        <div class="top">
+                            <div class="value-content">0</div>
+                        </div>
+                        <div class="bottom">
+                            <div class="value-content">0</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="unit-label">초</div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
